@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70" role="img" aria-label="BannerPro mark">
+  <defs>
+    <linearGradient id="foldA" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0759d9"/><stop offset="1" stop-color="#18c5ef"/></linearGradient>
+    <linearGradient id="foldB" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1a8df2"/><stop offset="1" stop-color="#0751c8"/></linearGradient>
+  </defs>
+  <path d="M4 14 36 2l27 14-31 17L4 23Z" fill="#0759d9"/>
+  <path d="m4 23 28 10v31L4 50Z" fill="#0b4db8"/>
+  <path d="m32 33 31-17v30L32 64Z" fill="url(#foldA)"/>
+  <path d="m32 33 31-17-3 27-28 16Z" fill="url(#foldB)" opacity=".9"/>
+</svg>
